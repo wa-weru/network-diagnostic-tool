@@ -1,31 +1,74 @@
-# Basic Network Diagnostic Tool
+# Network Diagnostic Tool
 
-A beginner Python command-line project for practising IT support and networking fundamentals.
+A Python-based network troubleshooting tool designed to perform basic network diagnostics and help identify common connectivity issues.
+
+## Overview
+
+This project demonstrates practical Python programming and foundational networking concepts. It provides simple diagnostic checks that can help users understand whether a domain can be resolved and whether a secure connection can be established.
 
 ## Features
-- Looks up a hostname using DNS.
-- Displays IP addresses returned by DNS.
-- Tests whether a TCP connection can be opened to the hostname on port 443.
-- Prints a basic troubleshooting summary.
+
+- **DNS Lookup:** Resolves a domain name into its associated IP addresses.
+- **HTTPS Connectivity Test:** Checks whether a TCP connection can be established on port 443.
+- **Diagnostic Summary:** Displays the results of the checks.
+- **Timestamp:** Records when the diagnostic test was performed.
+
+## Technologies Used
+
+- Python 3
+- Socket Programming
+- DNS Resolution
+- TCP/IP Networking
 
 ## Requirements
-- Python 3.8 or newer
-- No third-party packages
 
-## Run
+- Python 3.12 or compatible version
+- Internet connection
+
+## How to Run
+
+1. Clone or download this repository.
+2. Open the project folder in Visual Studio Code.
+3. Open a terminal in the project folder.
+4. Run:
+
 ```bash
-python network_diagnostic.py
+py network_diagnostic.py
 ```
-Enter a hostname such as `example.com` when prompted.
 
-## Concepts practised
-DNS resolution, IP addresses, TCP connections, ports, functions and exception handling.
+5. Enter a domain name when prompted, for example:
 
-## Limitations
-This is an educational tool, not a full diagnostic suite. A failed connection alone does not identify the cause. Results depend on network, firewall, DNS settings and target availability. It does not modify settings or scan devices.
+```text
+example.com
+```
 
-## Possible improvements
-- Allow the user to choose a port.
-- Save results to a report.
+## Learning Objectives
+
+This project was developed to strengthen practical understanding of:
+
+- Python scripting
+- Network troubleshooting
+- DNS resolution
+- TCP connectivity
+- Basic diagnostic reporting
+
+## Current Limitations
+
+- Tests TCP connectivity on port 443 only.
+- Requires an active internet connection.
+- Does not perform a full network security assessment.
+- Results may be affected by firewalls or network restrictions.
+
+## Future Improvements
+
+- Add configurable port testing.
+- Include response-time measurements.
+- Improve error handling and reporting.
 - Add automated tests.
-- Build a graphical interface.
+- Introduce a more detailed diagnostic report.
+
+## Author
+
+**wa-weru**
+
+Aspiring IT professional interested in IT support, networking, Python, and artificial intelligence.
